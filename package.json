@@ -1,0 +1,26 @@
+{
+  "name": "tp-noel-mongodb",
+  "version": "1.0.0",
+  "description": "```\r {\r   $jsonSchema: {\r     required: [\r       'donneur',\r       'produit',\r       'quantité',\r       'réception'\r     ],\r     properties: {\r       donneur: {\r         bsonType: 'string'\r       },\r       produit: {\r         bsonType: 'object',\r         required: [\r           'nom',\r           'catégorie'\r         ],\r         properties: {\r           nom: {\r             bsonType: 'string'\r           },\r           'catégorie': {\r             bsonType: 'string'\r           }\r         }\r       },\r       'quantité': {\r         bsonType: 'int'\r       },\r       'réception': {\r         bsonType: 'date'\r       }\r     }\r   }\r }\r ```",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CF-206/tp-noel-mongodb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/CF-206/tp-noel-mongodb/issues"
+  },
+  "homepage": "https://github.com/CF-206/tp-noel-mongodb#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mongodb": "^7.9.1"
+  }
+}
