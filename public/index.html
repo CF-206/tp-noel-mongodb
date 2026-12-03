@@ -8,6 +8,19 @@
 <body>
     <h1>Tableau de bord</h1>
     <p>Souhaits : <span id="total-souhaits"></span></p>
+    <form id="don-form">
+        <span id="return_msg"></span>
+        <span>Ajouter un don :</span>
+        <label for="donneur">Nom du donneur :</label>
+        <input type="text" name="donneur" placeholder="Nom du donneur" required>
+        <label for="produit_nom">Nom du produit :</label>
+        <input type="text" name="produit_nom" placeholder="Nom du produit" required>
+        <label for="produit_categorie">Catégorie du produit :</label>
+        <input type="text" name="produit_categorie" placeholder="Catégorie du produit" required>
+        <label for="quantité">Quantité :</label>
+        <input type="number" name="quantité" placeholder="Quantité" required>
+        <button type="submit">Ajouter un don</button>
+    </form>
     <script src="script.js"></script>
 </body>
 </html>
